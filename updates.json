@@ -86,6 +86,11 @@
           "version": "1.1.17",
           "update_link": "https://nopitch.github.io/glose-updates/glose-1.1.17.xpi",
           "update_hash": "sha256:4bc927a40b1ee80c6ebafed44ab29f9efa9e57897ca21f04101763389b696d66"
+        },
+        {
+          "version": "1.1.18",
+          "update_link": "https://nopitch.github.io/glose-updates/glose-1.1.18.xpi",
+          "update_hash": "sha256:1c405f9d035daa1fd8d9947892ad1db720dc944914511f53cb98657fe927bea3"
         }
       ]
     }
